@@ -1,0 +1,29 @@
+{
+  "name": "dshm-optional-entry-fail-alpha3",
+  "version": "1.0.0",
+  "private": false,
+  "description": "CONTROLLED FAULT INJECTION NEGATIVE CONTROL: own optional client entry fails, boot should continue (dshm-optional-entry-fail-alpha3)",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.2 <0.4.0"
+  }
+}
